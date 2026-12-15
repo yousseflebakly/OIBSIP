@@ -1,0 +1,45 @@
+.site-footer {
+  background: #1c1917;
+  color: white;
+  padding: 40px 24px;
+}
+
+.footer-container {
+  max-width: 1320px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Outfit", sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.footer-brand svg {
+  color: #fbbf24;
+}
+
+.footer-container p {
+  color: #d6d3d1;
+  font-size: 14px;
+}
+
+.footer-copyright {
+  color: #a8a29e;
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
