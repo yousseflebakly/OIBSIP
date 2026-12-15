@@ -1,0 +1,140 @@
+.auth-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+}
+
+.auth-brand-panel {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 48px;
+  color: white;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(28, 25, 23, 0.96),
+      rgba(65, 25, 20, 0.94)
+    );
+  overflow: hidden;
+}
+
+.auth-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  width: fit-content;
+  font-family: var(--font-heading);
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.auth-logo svg {
+  color: var(--color-secondary);
+}
+
+.auth-brand-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 600px;
+}
+
+.auth-brand-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  padding: 8px 16px;
+  border-radius: 30px;
+  background: rgba(245, 158, 11, 0.12);
+  color: var(--color-secondary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.auth-brand-content h1 {
+  font-size: clamp(42px, 5vw, 76px);
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.auth-brand-content h1 span {
+  color: var(--color-secondary);
+}
+
+.auth-brand-content p {
+  color: #d6d3d1;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 440px;
+}
+
+.auth-brand-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.auth-brand-features > div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.auth-brand-features svg {
+  color: var(--color-secondary);
+}
+
+.auth-brand-features span {
+  font-size: 13px;
+  color: #e7e5e4;
+}
+
+.auth-brand-footer {
+  color: #a8a29e;
+  font-size: 12px;
+}
+
+.auth-form-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 32px;
+  background: var(--color-background);
+}
+
+.auth-form-container {
+  width: 100%;
+  max-width: 440px;
+}
+
+@media (max-width: 900px) {
+  .auth-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-brand-panel {
+    position: static;
+    height: auto;
+    padding: 24px;
+  }
+  
+  .auth-brand-content,
+  .auth-brand-footer {
+    display: none;
+  }
+
+  .auth-form-panel {
+    padding: 40px 24px;
+  }
+
+  .auth-logo {
+    font-size: 24px;
+  }
+}
